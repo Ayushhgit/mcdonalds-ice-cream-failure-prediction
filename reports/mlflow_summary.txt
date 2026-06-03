@@ -1,0 +1,13 @@
+MLflow Experiment Summary
+================================================================================
+
+Experiment: McPredict-Experiments
+Experiment ID: 602047951359478018
+
+Runs:
+      tags.mlflow.runName  metrics.accuracy  metrics.f1_score  metrics.roc_auc
+0              xgboost_v1               1.0               1.0              1.0
+1        random_forest_v1               1.0               1.0              1.0
+2  logistic_regression_v1               1.0               1.0              1.0
+
+Best Model: xgboost_v1
